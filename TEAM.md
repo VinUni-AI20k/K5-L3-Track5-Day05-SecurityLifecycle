@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 05
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** DK
+- **Lớp** K5-L3-Track 5
 - **Nhóm chấm chéo Checkpoint 1 của chúng tôi**
 
 ## Thành viên
@@ -10,8 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | uscalurn | Nguyễn Minh Nhân | 2A202603723 | |
+| 2 | BSFactor | Nguyễn Nam Khánh | 2A202603871 | |
+| 3 | nguyenvantung04 | Nguyễn Văn Tùng | 2A202603471 | |
 
 ## Vai trong ba chu trình và Lab 5
 
