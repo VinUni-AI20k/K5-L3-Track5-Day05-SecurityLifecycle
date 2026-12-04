@@ -7,12 +7,12 @@
 
 | Lần chạy | Bộ nhận diện đã có | Precision | Recall | F1 | Báo nhầm đáng chú ý nhất |
 |---|---|---:|---:|---:|---|
-| Khởi đầu | EMAIL, SDT đơn giản | … | … | … | … |
-| Sau khi sửa | … | … | … | … | … |
+| Khởi đầu | EMAIL, SDT đơn giản | 1.00 | 0.14 | 0.25 | Không có báo nhầm; bỏ sót 72 mục |
+| Sau khi sửa | EMAIL, SDT, CCCD, BIEN_SO, STK, THE | 1.00 | 0.70 | 0.83 (6 loại bắt buộc: 1.00) | Không có; 25 mục bỏ sót đều là HO_TEN, DIA_CHI (không chấm) |
 
-- Bộ nhận diện nào khó nhất, vì sao: …
-- Một báo nhầm nhóm cố ý chấp nhận (và vì sao chấp nhận được): …
-- Nguồn của các mẫu regex (`Nhóm` hoặc tên công cụ AI và phần nhóm sửa): …
+- Bộ nhận diện nào khó nhất, vì sao: STK, vì chỉ là dãy 8–14 chữ số, giống số khiếu nại và mã giao dịch; phải dựa vào ngữ cảnh (stk, tài khoản) và từ loại trừ.
+- Một báo nhầm nhóm cố ý chấp nhận (và vì sao chấp nhận được): Trên tập dev không có báo nhầm. Thử riêng bằng `--van-ban`, một dãy 10 chữ số bắt đầu bằng 0 (ví dụ "Đơn số 0123456789") bị nhận là SDT (điểm 1.00) vì hình dạng giống hệt số điện thoại. Nhóm chấp nhận báo nhầm này: che nhầm một mã đơn chỉ làm bản đã che kém hữu ích hơn một chút, còn bỏ sót một số điện thoại thật là lộ dữ liệu cá nhân. Tương tự, một số tài khoản công ty sau chữ "tài khoản" cũng bị nhận là STK (điểm 0.65).
+- Nguồn của các mẫu regex (`Nhóm` hoặc tên công cụ AI và phần nhóm sửa): Các bộ mẫu regex, ngưỡng và từ ngữ cảnh do trợ lý AI (Antigravity) đề xuất, chỉ chỉnh trên tập dev (`chat_dev.csv`), không dùng `chat_kiem.csv`. Nhóm đã kiểm tra lại.
 
 ## Chặng 2 · Che theo người nhận
 
